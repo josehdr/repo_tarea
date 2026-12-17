@@ -10,7 +10,6 @@ contraseñas= {
     'Jose': 2512,
     'Fredo': 3333,
     'Viviana':6767,
-    'Viviana': 5555,
     'Geidi': 6666
 }
 nombre = st.text_input("Ingrese su nombre: ")
