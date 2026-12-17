@@ -5,10 +5,10 @@ st.title('Inicio de Sesion')
 
 
 contraseñas= {
-    'Daniel': 9999,
-    'Mariana': 5678,
-    'Jose': 9012,
-    'Freda': 9481,
+    'Daniel': 1234,
+    'Mariana': 1111,
+    'Jose': 2512,
+    'Fredo': 3333,
     'Viviana':6767,
     'Geidi': 6666
 }
