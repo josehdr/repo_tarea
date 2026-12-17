@@ -6,11 +6,12 @@ st.title('Inicio de Sesion')
 
 contraseñas= {
     'Daniel': 1234,
-    'Mariana':5678,
-    'Jose': 9012,
-    'Fredo':9481,
-    'Viviana':9481,
-    'Geidi': 1342
+    'Mariana': 1111,
+    'Jose': 2512,
+    'Fredo': 3333,
+    'Viviana':6767,
+    'Viviana': 5555,
+    'Geidi': 6666
 }
 nombre = st.text_input("Ingrese su nombre: ")
 contraseña = st.number_input("Ingrese su contraseña: ", step=1, value=0)
